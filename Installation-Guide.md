@@ -9,6 +9,7 @@ To Install ConvertToText, proceed with the following steps:
    or Download the Source code from **[RELEASE](https://github.com/NachiketNamjoshi/ConvertToText/releases)** Page and      extract it.
 
 2. Go To the root folder of the source and run `setup.py` as:
+
    `python setup.py install`
 
 # NOTE:
