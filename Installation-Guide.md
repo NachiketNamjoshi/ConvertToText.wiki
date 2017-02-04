@@ -14,7 +14,7 @@ To Install ConvertToText, proceed with the following steps:
 # NOTE:
 
 **You must fulfill the minimum requirements to successfully use ConvertToText.**
-Following Libraries must be installed prior to **Using* this module.
+Following Libraries must be installed prior to **Using** this module.
 
 * `PyPDF2` - [mstamy2/PyPDF2](https://github.com/mstamy2/PyPDF2)
 
