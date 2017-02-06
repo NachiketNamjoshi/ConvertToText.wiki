@@ -11,3 +11,6 @@ By being Pure-Python, it should run on any Python platform with dependencies on 
 * `Antiword` - [Adri van Os](http://www.winfield.demon.nl/)
 
 It is therefore a useful tool for projects that rely on heavy use of conversion of several file types. Just import this module and you are ready to rumble!
+
+
+For More Info, Checkout the **[HOMEPAGE](https://nachiketnamjoshi.github.io/ConvertToText)**
